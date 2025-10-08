@@ -1,0 +1,12 @@
+.vscode/
+
+# Node modules (if you later add node projects)
+node_modules/
+
+# build artifacts
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
